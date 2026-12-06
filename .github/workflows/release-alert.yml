@@ -1,0 +1,55 @@
+name: AI Release Alerts
+
+on:
+  schedule:
+    # Recovery watchdog. Normal 3-minute polling cadence is maintained inside the worker.
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      cycles:
+        description: "Three-minute polling cycles before handoff (1-100; normally 100)"
+        required: false
+        default: "100"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: ai-release-alerts-worker
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    if: vars.ALERTS_PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run offline test suite
+        run: python -m pytest -q
+      - name: Poll Anthropic and OpenAI releases
+        id: worker
+        run: python -u -m src.worker --cycles "$WORKER_CYCLES" --interval 180
+        env:
+          WORKER_CYCLES: ${{ inputs.cycles || '100' }}
+          GITHUB_TOKEN: ${{ github.token }}
+          EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          EMAIL_RECEIVER: ${{ secrets.EMAIL_RECEIVER }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5-nano' }}
+          OPENAI_REASONING_EFFORT: ${{ vars.OPENAI_REASONING_EFFORT || 'low' }}
+      - name: Start successor worker
+        if: ${{ !cancelled() && steps.worker.outputs.handoff == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run release-alert.yml --ref main
