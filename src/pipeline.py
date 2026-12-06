@@ -126,9 +126,15 @@ def run_cycle(
         # Source succeeded!
         stats.sources_ok += 1
         was_alert_active = bool(health.get("alert_active"))
+        had_failures = int(health.get("consecutive_failures", 0)) > 0
         health["consecutive_failures"] = 0
         health["last_error"] = ""
-        health["last_ok_at"] = now_utc.isoformat()
+        # Store exact timestamp on first check/recovery, and hourly buckets while idle
+        # so quiet 3-minute cycles do not create 480 Git commits/day on alert-state.
+        if had_failures or not health.get("last_ok_at"):
+            health["last_ok_at"] = now_utc.isoformat()
+        else:
+            health["last_ok_at"] = now_utc.strftime("%Y-%m-%dT%H:00:00+00:00")
 
         for warning in result.warnings:
             print(f"[{source.source_id}] warning: {warning}", flush=True)

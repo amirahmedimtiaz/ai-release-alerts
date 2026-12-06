@@ -10,6 +10,11 @@ on:
         description: "Three-minute polling cycles before handoff (1-100; normally 100)"
         required: false
         default: "100"
+      send_test_email:
+        description: "Send one live [TEST] summary email to verify AI + SMTP end-to-end"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,9 +43,15 @@ jobs:
         run: python -m pytest -q
       - name: Poll Anthropic and OpenAI releases
         id: worker
-        run: python -u -m src.worker --cycles "$WORKER_CYCLES" --interval 180
+        run: |
+          EXTRA_FLAGS=""
+          if [ "${SEND_TEST_EMAIL}" = "true" ]; then
+            EXTRA_FLAGS="--send-test-email"
+          fi
+          python -u -m src.worker --cycles "$WORKER_CYCLES" --interval 180 $EXTRA_FLAGS
         env:
           WORKER_CYCLES: ${{ inputs.cycles || '100' }}
+          SEND_TEST_EMAIL: ${{ inputs.send_test_email || 'false' }}
           GITHUB_TOKEN: ${{ github.token }}
           EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}

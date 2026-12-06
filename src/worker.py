@@ -148,6 +148,53 @@ def run_worker_loop(
     return 0
 
 
+def send_live_test_alert(
+    *,
+    sources,
+    http: ResilientHttpClient,
+    summarizer: OpenAISummarizer,
+    mailer: GmailMailer,
+) -> None:
+    """Fetch one live latest post, summarize with AI, and send a [TEST] email."""
+    from .article_extractor import extract_article_content
+    from .mailer import build_subject
+    from .models import ArticleContent
+
+    chosen = None
+    # Prefer OpenAI RSS (has immediate pubDate + recent flagship posts), fall back to any source.
+    for source in reversed(list(sources)):
+        try:
+            res = source.fetch(http)
+            if res.items:
+                chosen = res.items[0]
+                break
+        except Exception:
+            continue
+    if chosen is None:
+        raise RuntimeError("Could not fetch any live item for test alert")
+
+    try:
+        resp = http.get(chosen.url)
+        article = extract_article_content(resp.text)
+        if article.title and chosen.needs_metadata_fetch:
+            chosen.title = article.title
+        if article.published_at and chosen.published_at is None:
+            chosen.published_at = article.published_at
+        if article.description and not chosen.excerpt:
+            chosen.excerpt = article.description
+    except Exception as exc:
+        article = ArticleContent(fetch_error=str(exc))
+
+    summary = summarizer.summarize(chosen, article)
+    chosen.title = f"[TEST] {chosen.title}"
+    msg_id = mailer.send_release_alert(chosen, summary)
+    print(
+        f"[test-alert] SENT: {build_subject(chosen)} | {chosen.canonical_url} | "
+        f"used_ai={summary.used_ai} ({summary.model or summary.fallback_reason}) | msg_id={msg_id}",
+        flush=True,
+    )
+
+
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Continuous Anthropic & OpenAI release alert worker")
     parser.add_argument("--cycles", type=int, default=None, help="Polling cycles before handoff (default from env or 100)")
@@ -155,6 +202,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--max-hours", type=float, default=None, help="Maximum runtime in hours before handoff (default 5.0)")
     parser.add_argument("--dry-run", action="store_true", help="Discover and print without sending emails or pushing state")
     parser.add_argument("--preview-summaries", type=int, default=0, help="In --dry-run, run live AI summary preview on N latest items")
+    parser.add_argument("--send-test-email", action="store_true", help="Send one live [TEST] release email using the latest post to verify AI + SMTP end-to-end")
     parser.add_argument("--state-file", type=str, default=None, help="Local JSON state file path (overrides Git state branch)")
     parser.add_argument("--remote", type=str, default=None, help="Git remote URL for orphan alert-state branch")
     parser.add_argument("--no-update-check", action="store_true", help="Skip checking origin/main for code updates each cycle")
@@ -190,6 +238,11 @@ def main(argv: list[str] | None = None) -> int:
             smtp_ssl=settings.smtp_ssl,
         )
     )
+
+    if args.send_test_email:
+        if mailer is None:
+            raise ValueError("--send-test-email cannot be combined with --dry-run")
+        send_live_test_alert(sources=sources, http=http, summarizer=summarizer, mailer=mailer)
 
     if settings.dry_run and not args.state_file:
         state = AlertState()

@@ -239,6 +239,30 @@ def test_health_alert_threshold_cooldown_and_recovery() -> None:
     assert mailer.recoveries == ["openai_news"]
 
 
+def test_idle_cycles_in_same_hour_do_not_mutate_state() -> None:
+    t0 = datetime(2026, 12, 6, 14, 10, tzinfo=timezone.utc)
+    state = AlertState()
+    item = ReleaseItem(
+        source_id="openai_news",
+        provider="OpenAI",
+        url="https://openai.com/index/a",
+        canonical_url="https://openai.com/index/a",
+        title="A",
+    )
+    src = FakeSource("openai_news", "OpenAI", [item])
+    # Baseline
+    run_cycle(settings=_test_settings(), state=state, sources=[src], http=FakeHttp(), summarizer=FakeSummarizer(), mailer=FakeMailer(), now=t0)  # type: ignore[arg-type]
+    # Quiet cycle 1 in hour 14
+    run_cycle(settings=_test_settings(), state=state, sources=[src], http=FakeHttp(), summarizer=FakeSummarizer(), mailer=FakeMailer(), now=t0 + timedelta(minutes=3))  # type: ignore[arg-type]
+    snap1 = state.to_json()
+    # Quiet cycle 2 in same hour 14 -> byte-identical state!
+    run_cycle(settings=_test_settings(), state=state, sources=[src], http=FakeHttp(), summarizer=FakeSummarizer(), mailer=FakeMailer(), now=t0 + timedelta(minutes=6))  # type: ignore[arg-type]
+    assert state.to_json() == snap1
+    # Next UTC hour -> heartbeat updates cleanly
+    run_cycle(settings=_test_settings(), state=state, sources=[src], http=FakeHttp(), summarizer=FakeSummarizer(), mailer=FakeMailer(), now=t0 + timedelta(hours=1))  # type: ignore[arg-type]
+    assert state.to_json() != snap1
+
+
 def test_git_state_orphan_branch_roundtrip_and_conflict_fail_closed(tmp_path: Path) -> None:
     bare_remote = tmp_path / "remote.git"
     subprocess.run(["git", "init", "--bare", str(bare_remote)], check=True, capture_output=True)
