@@ -1,5 +1,11 @@
 {
-  "deliveries": [],
+  "deliveries": [
+    {
+      "message_id": "<a394222af432e9a5baecc19c@ai-release-alerts.local>",
+      "sent_at": "2026-12-07T20:07:43.848123+00:00",
+      "url": "https://www.anthropic.com/research/social-science-rct"
+    }
+  ],
   "heartbeat_hour": "2026-12-07T20",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
@@ -13352,6 +13358,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Smart Contracts"
+    },
+    "https://www.anthropic.com/research/social-science-rct": {
+      "first_seen_at": "2026-12-07T20:07:43.848123+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Can coding agents accelerate social science?"
     },
     "https://www.anthropic.com/research/softmax-linear-units": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
