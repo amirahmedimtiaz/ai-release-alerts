@@ -14,9 +14,14 @@
       "message_id": "<9d9823e93f22dcd61429d201@ai-release-alerts.local>",
       "sent_at": "2026-12-08T13:33:01.190416+00:00",
       "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
+    {
+      "message_id": "<0f2d1c782b0ce8d4256e5f13@ai-release-alerts.local>",
+      "sent_at": "2026-12-08T19:00:26.212485+00:00",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
     }
   ],
-  "heartbeat_hour": "2026-12-08T18",
+  "heartbeat_hour": "2026-12-08T19",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -13097,6 +13102,14 @@
       "status": "baseline",
       "title": "Natural Language Autoencoders"
     },
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": {
+      "first_seen_at": "2026-12-08T19:00:26.212485+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data"
+    },
     "https://www.anthropic.com/research/next-generation-constitutional-classifiers": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
       "provider": "Anthropic",
@@ -13680,7 +13693,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-08T18:00:00+00:00",
+      "last_ok_at": "2026-12-08T19:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -13688,7 +13701,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-08T18:00:00+00:00",
+      "last_ok_at": "2026-12-08T19:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -13696,7 +13709,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-08T18:00:00+00:00",
+      "last_ok_at": "2026-12-08T19:00:00+00:00",
       "provider": "OpenAI"
     }
   }
