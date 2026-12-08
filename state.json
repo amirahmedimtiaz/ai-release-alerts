@@ -4,6 +4,11 @@
       "message_id": "<a394222af432e9a5baecc19c@ai-release-alerts.local>",
       "sent_at": "2026-12-07T20:07:43.848123+00:00",
       "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+      "message_id": "<ef0258c6c89b6058cc0a46c7@ai-release-alerts.local>",
+      "sent_at": "2026-12-08T07:32:35.204633+00:00",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
     }
   ],
   "heartbeat_hour": "2026-12-08T07",
@@ -190,6 +195,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "How an Anthropic BDR in Japan runs his day with Claude Managed Agents"
+    },
+    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+      "first_seen_at": "2026-12-08T07:32:35.204633+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-07T19:30:18+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "How Anthropic's engineers turn ideas into AI agents"
     },
     "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
