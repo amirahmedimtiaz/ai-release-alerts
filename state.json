@@ -24,6 +24,11 @@
       "message_id": "<ed1489c8631c87b39cf4db22@ai-release-alerts.local>",
       "sent_at": "2026-12-08T21:09:34.033387+00:00",
       "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "message_id": "<407ecc61b0307a0a6098a575@ai-release-alerts.local>",
+      "sent_at": "2026-12-09T05:49:20.867478+00:00",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant"
     }
   ],
   "heartbeat_hour": "2026-12-09T05",
@@ -434,6 +439,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Using Claude Opus 5.5 as your daily driver for knowledge work"
+    },
+    "https://claude.com/resources/articles/workload-authorization-grant": {
+      "first_seen_at": "2026-12-09T05:49:20.867478+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-08T17:46:31+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Workload Authorization Grant: an open standard for secure agent access"
     },
     "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
