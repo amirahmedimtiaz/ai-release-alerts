@@ -39,6 +39,11 @@
       "message_id": "<3c9cb5abeff969ad31cd6c4c@ai-release-alerts.local>",
       "sent_at": "2026-12-09T13:13:59.093573+00:00",
       "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+    },
+    {
+      "message_id": "<42e3253ec9e531e3ea42e8b6@ai-release-alerts.local>",
+      "sent_at": "2026-12-09T18:08:21.843518+00:00",
+      "url": "https://www.anthropic.com/research/multi-agent-governance"
     }
   ],
   "heartbeat_hour": "2026-12-09T18",
@@ -13113,6 +13118,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Migrating API To Rust"
+    },
+    "https://www.anthropic.com/research/multi-agent-governance": {
+      "first_seen_at": "2026-12-09T18:08:21.843518+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "The political economy of multi-agent governance"
     },
     "https://www.anthropic.com/research/multi-agent-research-system": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
