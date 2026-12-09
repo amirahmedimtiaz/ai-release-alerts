@@ -39,6 +39,11 @@
       "message_id": "<42e3253ec9e531e3ea42e8b6@ai-release-alerts.local>",
       "sent_at": "2026-12-09T18:08:21.843518+00:00",
       "url": "https://www.anthropic.com/research/multi-agent-governance"
+    },
+    {
+      "message_id": "<9aaa3714ce73d7126d38cbb6@ai-release-alerts.local>",
+      "sent_at": "2026-12-09T20:35:35.925840+00:00",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
     }
   ],
   "heartbeat_hour": "2026-12-09T20",
@@ -9193,6 +9198,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Vijaye Raji to become CTO of Applications with acquisition of Statsig"
+    },
+    "https://openai.com/index/violence-interventions-in-chatgpt": {
+      "first_seen_at": "2026-12-09T20:35:35.925840+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
     },
     "https://openai.com/index/virgin-atlantic": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
