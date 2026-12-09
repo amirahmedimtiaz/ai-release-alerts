@@ -34,6 +34,11 @@
       "message_id": "<ab9cd625da72c11546e9e636@ai-release-alerts.local>",
       "sent_at": "2026-12-09T05:52:21.225206+00:00",
       "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+    },
+    {
+      "message_id": "<3c9cb5abeff969ad31cd6c4c@ai-release-alerts.local>",
+      "sent_at": "2026-12-09T13:13:59.093573+00:00",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
     }
   ],
   "heartbeat_hour": "2026-12-09T13",
@@ -164,6 +169,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Claude Security now scans continuously and tracks fixes"
+    },
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack": {
+      "first_seen_at": "2026-12-09T13:13:59.093573+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-09T01:11:32+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Claude Tag is now generally available in Slack"
     },
     "https://claude.com/resources/articles/claude-tag-guide-for-startups": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
