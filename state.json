@@ -29,6 +29,11 @@
       "message_id": "<407ecc61b0307a0a6098a575@ai-release-alerts.local>",
       "sent_at": "2026-12-09T05:49:20.867478+00:00",
       "url": "https://claude.com/resources/articles/workload-authorization-grant"
+    },
+    {
+      "message_id": "<ab9cd625da72c11546e9e636@ai-release-alerts.local>",
+      "sent_at": "2026-12-09T05:52:21.225206+00:00",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
     }
   ],
   "heartbeat_hour": "2026-12-09T05",
@@ -303,6 +308,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Introducing Personal Finance in Claude"
+    },
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude": {
+      "first_seen_at": "2026-12-09T05:52:21.225206+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-08T17:49:31+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Bringing QuickBooks Financial Platform into Claude"
     },
     "https://claude.com/resources/articles/j-crew-style-advisor-with-claude": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
