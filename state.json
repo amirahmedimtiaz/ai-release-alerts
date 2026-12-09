@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<a394222af432e9a5baecc19c@ai-release-alerts.local>",
-      "sent_at": "2026-12-07T20:07:43.848123+00:00",
-      "url": "https://www.anthropic.com/research/social-science-rct"
-    },
-    {
       "message_id": "<ef0258c6c89b6058cc0a46c7@ai-release-alerts.local>",
       "sent_at": "2026-12-08T07:32:35.204633+00:00",
       "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
