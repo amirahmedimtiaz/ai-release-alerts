@@ -49,9 +49,14 @@
       "message_id": "<4009cd96dd72937025034d39@ai-release-alerts.local>",
       "sent_at": "2026-12-10T20:55:27.661771+00:00",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "message_id": "<239eb0f2751ab3ac549a05a2@ai-release-alerts.local>",
+      "sent_at": "2026-12-10T22:01:35.138048+00:00",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
     }
   ],
-  "heartbeat_hour": "2026-12-10T21",
+  "heartbeat_hour": "2026-12-10T22",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -12028,6 +12033,14 @@
       "status": "baseline",
       "title": "Accelerating Scientific Research"
     },
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities": {
+      "first_seen_at": "2026-12-10T22:01:35.138048+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Understanding the acceleration in AI capabilities"
+    },
     "https://www.anthropic.com/research/advanced-tool-use": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
       "provider": "Anthropic",
@@ -13811,7 +13824,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-10T21:00:00+00:00",
+      "last_ok_at": "2026-12-10T22:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -13819,7 +13832,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-10T21:00:00+00:00",
+      "last_ok_at": "2026-12-10T22:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -13827,7 +13840,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-10T21:00:00+00:00",
+      "last_ok_at": "2026-12-10T22:00:00+00:00",
       "provider": "OpenAI"
     }
   }
