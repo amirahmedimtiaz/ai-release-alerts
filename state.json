@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<ef0258c6c89b6058cc0a46c7@ai-release-alerts.local>",
-      "sent_at": "2026-12-08T07:32:35.204633+00:00",
-      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
-    },
-    {
       "message_id": "<9d9823e93f22dcd61429d201@ai-release-alerts.local>",
       "sent_at": "2026-12-08T13:33:01.190416+00:00",
       "url": "https://openai.com/index/millennium-expands-openai-access"
