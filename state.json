@@ -49,6 +49,11 @@
       "message_id": "<41662e5aecd5b067d63cb06e@ai-release-alerts.local>",
       "sent_at": "2026-12-10T15:13:03.658068+00:00",
       "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    },
+    {
+      "message_id": "<4009cd96dd72937025034d39@ai-release-alerts.local>",
+      "sent_at": "2026-12-10T20:55:27.661771+00:00",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
     }
   ],
   "heartbeat_hour": "2026-12-10T20",
@@ -7699,6 +7704,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Reasoning models struggle to control their chains of thought, and that\u2019s good"
+    },
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+      "first_seen_at": "2026-12-10T20:55:27.661771+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Reconstructing molecular structures with AI"
     },
     "https://openai.com/index/red-teaming-network": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
