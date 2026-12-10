@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<ed1489c8631c87b39cf4db22@ai-release-alerts.local>",
-      "sent_at": "2026-12-08T21:09:34.033387+00:00",
-      "url": "https://openai.com/index/vulnerability-response-with-ai"
-    },
-    {
       "message_id": "<407ecc61b0307a0a6098a575@ai-release-alerts.local>",
       "sent_at": "2026-12-09T05:49:20.867478+00:00",
       "url": "https://claude.com/resources/articles/workload-authorization-grant"
