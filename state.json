@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<9d9823e93f22dcd61429d201@ai-release-alerts.local>",
-      "sent_at": "2026-12-08T13:33:01.190416+00:00",
-      "url": "https://openai.com/index/millennium-expands-openai-access"
-    },
-    {
       "message_id": "<0f2d1c782b0ce8d4256e5f13@ai-release-alerts.local>",
       "sent_at": "2026-12-08T19:00:26.212485+00:00",
       "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
