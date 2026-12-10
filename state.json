@@ -49,6 +49,11 @@
       "message_id": "<1d9e9ff7a36c0f55144c4998@ai-release-alerts.local>",
       "sent_at": "2026-12-10T11:57:43.465913+00:00",
       "url": "https://claude.com/resources/articles/async-tools"
+    },
+    {
+      "message_id": "<41662e5aecd5b067d63cb06e@ai-release-alerts.local>",
+      "sent_at": "2026-12-10T15:13:03.658068+00:00",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
     }
   ],
   "heartbeat_hour": "2026-12-10T15",
@@ -5339,6 +5344,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Intuit and OpenAI join forces on new AI-powered experiences"
+    },
+    "https://openai.com/index/investing-in-san-francisco-housing": {
+      "first_seen_at": "2026-12-10T15:13:03.658068+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Investing in San Francisco"
     },
     "https://openai.com/index/invideo-ai": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
