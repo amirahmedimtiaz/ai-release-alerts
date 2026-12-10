@@ -44,9 +44,14 @@
       "message_id": "<9aaa3714ce73d7126d38cbb6@ai-release-alerts.local>",
       "sent_at": "2026-12-09T20:35:35.925840+00:00",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+    },
+    {
+      "message_id": "<7c8d3e6a059a50274b6fe71c@ai-release-alerts.local>",
+      "sent_at": "2026-12-10T05:00:17.320376+00:00",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
     }
   ],
-  "heartbeat_hour": "2026-12-10T04",
+  "heartbeat_hour": "2026-12-10T05",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -374,6 +379,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Make long-running agents faster with message threads"
+    },
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": {
+      "first_seen_at": "2026-12-10T05:00:17.320376+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-09T16:57:07+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)"
     },
     "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
@@ -13766,7 +13779,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-10T04:00:00+00:00",
+      "last_ok_at": "2026-12-10T05:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -13774,7 +13787,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-10T04:00:00+00:00",
+      "last_ok_at": "2026-12-10T05:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -13782,7 +13795,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-10T04:00:00+00:00",
+      "last_ok_at": "2026-12-10T05:00:00+00:00",
       "provider": "OpenAI"
     }
   }
