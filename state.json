@@ -13859,7 +13859,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-11T23:48:36.080632+00:00",
+      "last_ok_at": "2026-12-11T23:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
