@@ -49,6 +49,11 @@
       "message_id": "<88ab0d834e140996004aa710@ai-release-alerts.local>",
       "sent_at": "2026-12-11T00:28:38.381340+00:00",
       "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "message_id": "<449001a5782cb50dd0f73600@ai-release-alerts.local>",
+      "sent_at": "2026-12-11T06:17:17.607941+00:00",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
     }
   ],
   "heartbeat_hour": "2026-12-11T06",
@@ -107,6 +112,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Claude Duet Safety, Privacy, and Security"
+    },
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+      "first_seen_at": "2026-12-11T06:17:17.607941+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-10T18:15:03+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Work has a new rhythm with Claude Duet"
     },
     "https://claude.com/resources/articles/claude-enterprise-security-updates": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
