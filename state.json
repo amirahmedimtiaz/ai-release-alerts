@@ -49,6 +49,11 @@
       "message_id": "<449001a5782cb50dd0f73600@ai-release-alerts.local>",
       "sent_at": "2026-12-11T06:17:17.607941+00:00",
       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "message_id": "<e266019935ff5987a5c5c951@ai-release-alerts.local>",
+      "sent_at": "2026-12-11T13:38:48.301424+00:00",
+      "url": "https://www.anthropic.com/podcast"
     }
   ],
   "heartbeat_hour": "2026-12-11T13",
@@ -57,14 +62,7 @@
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
     "openai_news": "2026-12-06T14:26:02.664983+00:00"
   },
-  "pending_retries": {
-    "https://www.anthropic.com/podcast": {
-      "attempts": 1,
-      "first_seen_at": "2026-12-11T13:35:48.141354+00:00",
-      "last_attempted_at": "2026-12-11T13:35:48.141354+00:00",
-      "last_error": "GET https://www.anthropic.com/podcast failed: curl_cffi:chrome: HTTP 404"
-    }
-  },
+  "pending_retries": {},
   "schema_version": 1,
   "seen_items": {
     "https://claude.com/resources/articles/agent-observability-on-the-claude-platform": {
@@ -11946,6 +11944,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Path To Hope"
+    },
+    "https://www.anthropic.com/podcast": {
+      "first_seen_at": "2026-12-11T13:38:48.301424+00:00",
+      "provider": "Anthropic",
+      "published_at": null,
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Inside Anthropic"
     },
     "https://www.anthropic.com/policy-on-the-ai-exponential": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
