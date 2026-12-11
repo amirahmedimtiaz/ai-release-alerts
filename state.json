@@ -13856,10 +13856,10 @@
     },
     "claude_articles": {
       "alert_active": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "last_alerted_at": null,
-      "last_error": "Claude articles RSS failed: GET https://claude.com/resources/articles/rss.xml failed after 3 attempts: requests: HTTPSConnectionPool(host='claude.com', port=443): Max retries exceeded with url: /resources/articles/rss.xml (Caused by NewConnectionError(\"HTTPSConnection(host='claude.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-      "last_ok_at": "2026-12-11T23:00:00+00:00",
+      "last_error": "",
+      "last_ok_at": "2026-12-11T23:48:36.080632+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
