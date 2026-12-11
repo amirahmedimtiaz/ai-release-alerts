@@ -49,9 +49,14 @@
       "message_id": "<e266019935ff5987a5c5c951@ai-release-alerts.local>",
       "sent_at": "2026-12-11T13:38:48.301424+00:00",
       "url": "https://www.anthropic.com/podcast"
+    },
+    {
+      "message_id": "<c530ccf1893932c2fbedac9b@ai-release-alerts.local>",
+      "sent_at": "2026-12-11T20:00:17.811384+00:00",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     }
   ],
-  "heartbeat_hour": "2026-12-11T19",
+  "heartbeat_hour": "2026-12-11T20",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -4907,6 +4912,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Introducing GPT-6.2 Astra and Sol"
+    },
+    "https://openai.com/index/introducing-gpt-6-3-astra": {
+      "first_seen_at": "2026-12-11T20:00:17.811384+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Introducing GPT\u20116.3 Astra"
     },
     "https://openai.com/index/introducing-gpt-6-cyber": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
@@ -13843,7 +13856,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-11T19:00:00+00:00",
+      "last_ok_at": "2026-12-11T20:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -13851,7 +13864,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-11T19:00:00+00:00",
+      "last_ok_at": "2026-12-11T20:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -13859,7 +13872,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-11T19:00:00+00:00",
+      "last_ok_at": "2026-12-11T20:00:00+00:00",
       "provider": "OpenAI"
     }
   }
