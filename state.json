@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<9aaa3714ce73d7126d38cbb6@ai-release-alerts.local>",
-      "sent_at": "2026-12-09T20:35:35.925840+00:00",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-    },
-    {
       "message_id": "<7c8d3e6a059a50274b6fe71c@ai-release-alerts.local>",
       "sent_at": "2026-12-10T05:00:17.320376+00:00",
       "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
