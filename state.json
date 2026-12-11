@@ -57,7 +57,14 @@
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
     "openai_news": "2026-12-06T14:26:02.664983+00:00"
   },
-  "pending_retries": {},
+  "pending_retries": {
+    "https://www.anthropic.com/podcast": {
+      "attempts": 1,
+      "first_seen_at": "2026-12-11T13:35:48.141354+00:00",
+      "last_attempted_at": "2026-12-11T13:35:48.141354+00:00",
+      "last_error": "GET https://www.anthropic.com/podcast failed: curl_cffi:chrome: HTTP 404"
+    }
+  },
   "schema_version": 1,
   "seen_items": {
     "https://claude.com/resources/articles/agent-observability-on-the-claude-platform": {
