@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<407ecc61b0307a0a6098a575@ai-release-alerts.local>",
-      "sent_at": "2026-12-09T05:49:20.867478+00:00",
-      "url": "https://claude.com/resources/articles/workload-authorization-grant"
-    },
-    {
       "message_id": "<ab9cd625da72c11546e9e636@ai-release-alerts.local>",
       "sent_at": "2026-12-09T05:52:21.225206+00:00",
       "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
