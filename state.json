@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<239eb0f2751ab3ac549a05a2@ai-release-alerts.local>",
-      "sent_at": "2026-12-10T22:01:35.138048+00:00",
-      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-    },
-    {
       "message_id": "<88ab0d834e140996004aa710@ai-release-alerts.local>",
       "sent_at": "2026-12-11T00:28:38.381340+00:00",
       "url": "https://www.anthropic.com/news/risk-report-updates"
@@ -31,7 +26,7 @@
       "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
     }
   ],
-  "heartbeat_hour": "2026-12-12T21",
+  "heartbeat_hour": "2026-12-12T22",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -13839,7 +13834,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-12T21:00:00+00:00",
+      "last_ok_at": "2026-12-12T22:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -13847,7 +13842,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-12T21:00:00+00:00",
+      "last_ok_at": "2026-12-12T22:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -13855,7 +13850,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-12T21:00:00+00:00",
+      "last_ok_at": "2026-12-12T22:00:00+00:00",
       "provider": "OpenAI"
     }
   }
