@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<1d9e9ff7a36c0f55144c4998@ai-release-alerts.local>",
-      "sent_at": "2026-12-10T11:57:43.465913+00:00",
-      "url": "https://claude.com/resources/articles/async-tools"
-    },
-    {
       "message_id": "<41662e5aecd5b067d63cb06e@ai-release-alerts.local>",
       "sent_at": "2026-12-10T15:13:03.658068+00:00",
       "url": "https://openai.com/index/investing-in-san-francisco-housing"
