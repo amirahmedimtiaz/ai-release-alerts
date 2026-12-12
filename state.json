@@ -44,6 +44,11 @@
       "message_id": "<c530ccf1893932c2fbedac9b@ai-release-alerts.local>",
       "sent_at": "2026-12-11T20:00:17.811384+00:00",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "message_id": "<94c587d502ac6dc57170d611@ai-release-alerts.local>",
+      "sent_at": "2026-12-12T05:24:57.746135+00:00",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
     }
   ],
   "heartbeat_hour": "2026-12-12T05",
@@ -246,6 +251,14 @@
       "source_id": "claude_articles",
       "status": "sent",
       "title": "Find and build on artifacts your coworkers share"
+    },
+    "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
+      "first_seen_at": "2026-12-12T05:24:57.746135+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-11T17:23:46+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Giving defenders the advantage in the AI transition"
     },
     "https://claude.com/resources/articles/hcltech-joins-claude-partner-network": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
