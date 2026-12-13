@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<e266019935ff5987a5c5c951@ai-release-alerts.local>",
-      "sent_at": "2026-12-11T13:38:48.301424+00:00",
-      "url": "https://www.anthropic.com/podcast"
-    },
-    {
       "message_id": "<c530ccf1893932c2fbedac9b@ai-release-alerts.local>",
       "sent_at": "2026-12-11T20:00:17.811384+00:00",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
