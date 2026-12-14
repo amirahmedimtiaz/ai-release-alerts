@@ -9,6 +9,11 @@
       "message_id": "<db0dc8bb8f48915592025c28@ai-release-alerts.local>",
       "sent_at": "2026-12-14T19:20:18.119507+00:00",
       "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "message_id": "<07658956d3a447949aaa42a8@ai-release-alerts.local>",
+      "sent_at": "2026-12-14T21:50:29.916455+00:00",
+      "url": "https://openai.com/index/is-insurance-the-answer"
     }
   ],
   "heartbeat_hour": "2026-12-14T21",
@@ -5347,6 +5352,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "How invideo improves color grading 3x with GPT\u20116 Astra"
+    },
+    "https://openai.com/index/is-insurance-the-answer": {
+      "first_seen_at": "2026-12-14T21:50:29.916455+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Is insurance the answer?"
     },
     "https://openai.com/index/itau-generative-ai": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
