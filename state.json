@@ -1,5 +1,11 @@
 {
-  "deliveries": [],
+  "deliveries": [
+    {
+      "message_id": "<974ad9b2839a5e5f6e747d1b@ai-release-alerts.local>",
+      "sent_at": "2026-12-14T17:14:12.897215+00:00",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    }
+  ],
   "heartbeat_hour": "2026-12-14T17",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
@@ -6288,6 +6294,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "OpenAI and NORAD team up to bring new magic to \u201cNORAD Tracks Santa\u201d"
+    },
+    "https://openai.com/index/norad-tracks-santa-2026": {
+      "first_seen_at": "2026-12-14T17:14:12.897215+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d"
     },
     "https://openai.com/index/notion": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
