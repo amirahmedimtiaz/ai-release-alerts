@@ -14,6 +14,11 @@
       "message_id": "<07658956d3a447949aaa42a8@ai-release-alerts.local>",
       "sent_at": "2026-12-14T21:50:29.916455+00:00",
       "url": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
+      "message_id": "<062ab09e0119b326dbd6b47a@ai-release-alerts.local>",
+      "sent_at": "2026-12-14T23:14:33.241229+00:00",
+      "url": "https://openai.com/index/preserving-human-understanding"
     }
   ],
   "heartbeat_hour": "2026-12-14T23",
@@ -7584,6 +7589,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "How Preply combines AI and human tutors to personalize learning"
+    },
+    "https://openai.com/index/preserving-human-understanding": {
+      "first_seen_at": "2026-12-14T23:14:33.241229+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Preserving human understanding in the age of superintelligence"
     },
     "https://openai.com/index/previewing-gpt-5-6-sol": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
