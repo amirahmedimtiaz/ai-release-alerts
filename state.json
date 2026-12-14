@@ -1,11 +1,5 @@
 {
-  "deliveries": [
-    {
-      "message_id": "<94c587d502ac6dc57170d611@ai-release-alerts.local>",
-      "sent_at": "2026-12-12T05:24:57.746135+00:00",
-      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition"
-    }
-  ],
+  "deliveries": [],
   "heartbeat_hour": "2026-12-14T05",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
