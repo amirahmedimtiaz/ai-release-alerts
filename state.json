@@ -4,6 +4,11 @@
       "message_id": "<974ad9b2839a5e5f6e747d1b@ai-release-alerts.local>",
       "sent_at": "2026-12-14T17:14:12.897215+00:00",
       "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "message_id": "<db0dc8bb8f48915592025c28@ai-release-alerts.local>",
+      "sent_at": "2026-12-14T19:20:18.119507+00:00",
+      "url": "https://openai.com/index/meet-skydive"
     }
   ],
   "heartbeat_hour": "2026-12-14T19",
@@ -5854,6 +5859,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Measuring how AI agents handle everyday wet-lab science"
+    },
+    "https://openai.com/index/meet-skydive": {
+      "first_seen_at": "2026-12-14T19:20:18.119507+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Meet Skydive"
     },
     "https://openai.com/index/memory-and-new-controls-for-chatgpt": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
