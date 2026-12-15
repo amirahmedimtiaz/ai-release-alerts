@@ -12111,6 +12111,14 @@
       "status": "baseline",
       "title": "Path To Hope"
     },
+    "https://www.anthropic.com/physical-ai": {
+      "first_seen_at": "2026-12-15T22:46:13.376811+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-08-27T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "stale_skipped",
+      "title": "Physical AI: Model Hardware Standard case studies"
+    },
     "https://www.anthropic.com/podcast": {
       "first_seen_at": "2026-12-11T13:38:48.301424+00:00",
       "provider": "Anthropic",
