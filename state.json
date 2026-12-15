@@ -69,6 +69,16 @@
       "message_id": "<8613b98d30c20058ed6a42d1@ai-release-alerts.local>",
       "sent_at": "2026-12-15T17:12:47.402187+00:00",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "message_id": "<e86aae62215a24bc76a7862c@ai-release-alerts.local>",
+      "sent_at": "2026-12-15T18:18:51.472954+00:00",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "message_id": "<4e15380ee7ce05b52ce0f9e5@ai-release-alerts.local>",
+      "sent_at": "2026-12-15T18:18:51.472954+00:00",
+      "url": "https://openai.com/index/the-judgement-bubble"
     }
   ],
   "heartbeat_hour": "2026-12-15T18",
@@ -2975,6 +2985,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Dota 2 with large scale deep reinforcement learning"
+    },
+    "https://openai.com/index/dynamic-weird-machine-programming": {
+      "first_seen_at": "2026-12-15T18:18:51.472954+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Dynamic Weird Machine Programming"
     },
     "https://openai.com/index/economic-impacts": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
@@ -8975,6 +8993,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "The International 2018: Results"
+    },
+    "https://openai.com/index/the-judgement-bubble": {
+      "first_seen_at": "2026-12-15T18:18:51.472954+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "The judgement bubble"
     },
     "https://openai.com/index/the-next-evolution-of-the-agents-sdk": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
