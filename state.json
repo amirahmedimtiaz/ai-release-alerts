@@ -79,6 +79,11 @@
       "message_id": "<4e15380ee7ce05b52ce0f9e5@ai-release-alerts.local>",
       "sent_at": "2026-12-15T18:18:51.472954+00:00",
       "url": "https://openai.com/index/the-judgement-bubble"
+    },
+    {
+      "message_id": "<18c4d44b746c5f8c78752765@ai-release-alerts.local>",
+      "sent_at": "2026-12-15T21:37:07.674093+00:00",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
     }
   ],
   "heartbeat_hour": "2026-12-15T21",
@@ -11593,6 +11598,14 @@
       "source_id": "anthropic_site",
       "status": "sent",
       "title": "Physical AI"
+    },
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+      "first_seen_at": "2026-12-15T21:37:07.674093+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies"
     },
     "https://www.anthropic.com/news/policy-recap-q4-2023": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
