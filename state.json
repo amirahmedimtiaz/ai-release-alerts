@@ -39,6 +39,11 @@
       "message_id": "<02f5b25d105574f2a3e2c33d@ai-release-alerts.local>",
       "sent_at": "2026-12-15T05:51:02.474635+00:00",
       "url": "https://claude.com/resources/articles/make-widgets"
+    },
+    {
+      "message_id": "<0bd92d5ec1998d78363c433f@ai-release-alerts.local>",
+      "sent_at": "2026-12-15T07:42:12.471851+00:00",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
     }
   ],
   "heartbeat_hour": "2026-12-15T07",
@@ -9729,6 +9734,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Recursive Self Improvement"
+    },
+    "https://www.anthropic.com/institute/scaling-agents": {
+      "first_seen_at": "2026-12-15T07:42:12.471851+00:00",
+      "provider": "Anthropic",
+      "published_at": null,
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Evidence from scaling agents at Anthropic"
     },
     "https://www.anthropic.com/national-security-and-public-sector-advisory-council": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
