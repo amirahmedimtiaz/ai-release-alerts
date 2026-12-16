@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<062ab09e0119b326dbd6b47a@ai-release-alerts.local>",
-      "sent_at": "2026-12-14T23:14:33.241229+00:00",
-      "url": "https://openai.com/index/preserving-human-understanding"
-    },
-    {
       "message_id": "<9669cb99f8e518f5f0d86735@ai-release-alerts.local>",
       "sent_at": "2026-12-14T23:35:34.480402+00:00",
       "url": "https://www.anthropic.com/news/physical-ai"
