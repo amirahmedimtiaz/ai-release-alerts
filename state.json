@@ -84,9 +84,14 @@
       "message_id": "<18c4d44b746c5f8c78752765@ai-release-alerts.local>",
       "sent_at": "2026-12-15T21:37:07.674093+00:00",
       "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "message_id": "<a990be618dbd39457d53e27d@ai-release-alerts.local>",
+      "sent_at": "2026-12-16T05:01:30.614017+00:00",
+      "url": "https://claude.com/resources/articles/salesforce-in-claude"
     }
   ],
-  "heartbeat_hour": "2026-12-16T04",
+  "heartbeat_hour": "2026-12-16T05",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -518,6 +523,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Run Claude on premises via AWS AI Factories"
+    },
+    "https://claude.com/resources/articles/salesforce-in-claude": {
+      "first_seen_at": "2026-12-16T05:01:30.614017+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-15T16:59:18+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Bringing Salesforce into Claude"
     },
     "https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
@@ -14038,7 +14051,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-16T04:00:00+00:00",
+      "last_ok_at": "2026-12-16T05:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14046,7 +14059,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-16T04:00:00+00:00",
+      "last_ok_at": "2026-12-16T05:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14054,7 +14067,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-16T04:00:00+00:00",
+      "last_ok_at": "2026-12-16T05:00:00+00:00",
       "provider": "OpenAI"
     }
   }
