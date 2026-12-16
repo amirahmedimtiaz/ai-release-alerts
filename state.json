@@ -89,6 +89,11 @@
       "message_id": "<a990be618dbd39457d53e27d@ai-release-alerts.local>",
       "sent_at": "2026-12-16T05:01:30.614017+00:00",
       "url": "https://claude.com/resources/articles/salesforce-in-claude"
+    },
+    {
+      "message_id": "<aea05961fdb42ef7c513a8b8@ai-release-alerts.local>",
+      "sent_at": "2026-12-16T06:58:36.961931+00:00",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
     }
   ],
   "heartbeat_hour": "2026-12-16T06",
@@ -235,6 +240,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Claude projects are now in beta on Team and Enterprise plans"
+    },
+    "https://claude.com/resources/articles/claude-science-easier-to-use-and-share": {
+      "first_seen_at": "2026-12-16T06:58:36.961931+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-15T18:57:21+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Making Claude Science easier to use and share"
     },
     "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
