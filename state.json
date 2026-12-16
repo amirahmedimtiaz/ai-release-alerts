@@ -96,7 +96,7 @@
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
     }
   ],
-  "heartbeat_hour": "2026-12-16T09",
+  "heartbeat_hour": "2026-12-16T10",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -14064,7 +14064,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-16T09:00:00+00:00",
+      "last_ok_at": "2026-12-16T10:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14072,7 +14072,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-16T09:00:00+00:00",
+      "last_ok_at": "2026-12-16T10:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14080,7 +14080,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-16T09:00:00+00:00",
+      "last_ok_at": "2026-12-16T10:00:00+00:00",
       "provider": "OpenAI"
     }
   }
