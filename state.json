@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<9669cb99f8e518f5f0d86735@ai-release-alerts.local>",
-      "sent_at": "2026-12-14T23:35:34.480402+00:00",
-      "url": "https://www.anthropic.com/news/physical-ai"
-    },
-    {
       "message_id": "<253cb125cc36537cdb94b3d5@ai-release-alerts.local>",
       "sent_at": "2026-12-15T02:26:45.289815+00:00",
       "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
