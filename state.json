@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<297804c941d40c1c012f72d7@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T14:30:38.603774+00:00",
-      "url": "https://openai.com/index/enterprise-ai-in-2027"
-    },
-    {
       "message_id": "<8613b98d30c20058ed6a42d1@ai-release-alerts.local>",
       "sent_at": "2026-12-15T17:12:47.402187+00:00",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
