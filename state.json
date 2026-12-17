@@ -49,6 +49,11 @@
       "message_id": "<a7700370014aade4c01cf42a@ai-release-alerts.local>",
       "sent_at": "2026-12-17T05:30:43.681427+00:00",
       "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+    },
+    {
+      "message_id": "<699859a80f98f8df18d0871c@ai-release-alerts.local>",
+      "sent_at": "2026-12-17T16:58:32.364342+00:00",
+      "url": "https://www.anthropic.com/conjectures"
     }
   ],
   "heartbeat_hour": "2026-12-17T16",
@@ -9707,6 +9712,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Sonnet"
+    },
+    "https://www.anthropic.com/conjectures": {
+      "first_seen_at": "2026-12-17T16:58:32.364342+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Introducing Claude Conjectures"
     },
     "https://www.anthropic.com/constitution": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
