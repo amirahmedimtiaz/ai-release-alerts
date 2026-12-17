@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<253cb125cc36537cdb94b3d5@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T02:26:45.289815+00:00",
-      "url": "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build"
-    },
-    {
       "message_id": "<e9c6b6d4486520e1df408867@ai-release-alerts.local>",
       "sent_at": "2026-12-15T04:56:57.593712+00:00",
       "url": "https://claude.com/resources/articles/auto-model-router"
