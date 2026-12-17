@@ -1,16 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<e86aae62215a24bc76a7862c@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T18:18:51.472954+00:00",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming"
-    },
-    {
-      "message_id": "<4e15380ee7ce05b52ce0f9e5@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T18:18:51.472954+00:00",
-      "url": "https://openai.com/index/the-judgement-bubble"
-    },
-    {
       "message_id": "<18c4d44b746c5f8c78752765@ai-release-alerts.local>",
       "sent_at": "2026-12-15T21:37:07.674093+00:00",
       "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
