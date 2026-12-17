@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<6b1e7e3867910f98cbb8099f@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T09:06:08.575925+00:00",
-      "url": "https://claude.com/resources/articles/introducing-reseller-program"
-    },
-    {
       "message_id": "<d45b7e372b6c2dbeff674958@ai-release-alerts.local>",
       "sent_at": "2026-12-15T10:06:12.489990+00:00",
       "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
