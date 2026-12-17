@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<0bd92d5ec1998d78363c433f@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T07:42:12.471851+00:00",
-      "url": "https://www.anthropic.com/institute/scaling-agents"
-    },
-    {
       "message_id": "<6b1e7e3867910f98cbb8099f@ai-release-alerts.local>",
       "sent_at": "2026-12-15T09:06:08.575925+00:00",
       "url": "https://claude.com/resources/articles/introducing-reseller-program"
