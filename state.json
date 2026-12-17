@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<8613b98d30c20058ed6a42d1@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T17:12:47.402187+00:00",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
-    },
-    {
       "message_id": "<e86aae62215a24bc76a7862c@ai-release-alerts.local>",
       "sent_at": "2026-12-15T18:18:51.472954+00:00",
       "url": "https://openai.com/index/dynamic-weird-machine-programming"
