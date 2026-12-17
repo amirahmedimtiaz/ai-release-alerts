@@ -1,16 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<d45b7e372b6c2dbeff674958@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T10:06:12.489990+00:00",
-      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
-    },
-    {
-      "message_id": "<aa3f083048a4981c1b1807ac@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T10:06:12.489990+00:00",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
-    },
-    {
       "message_id": "<297804c941d40c1c012f72d7@ai-release-alerts.local>",
       "sent_at": "2026-12-15T14:30:38.603774+00:00",
       "url": "https://openai.com/index/enterprise-ai-in-2027"
