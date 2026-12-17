@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<e9c6b6d4486520e1df408867@ai-release-alerts.local>",
-      "sent_at": "2026-12-15T04:56:57.593712+00:00",
-      "url": "https://claude.com/resources/articles/auto-model-router"
-    },
-    {
       "message_id": "<02f5b25d105574f2a3e2c33d@ai-release-alerts.local>",
       "sent_at": "2026-12-15T05:51:02.474635+00:00",
       "url": "https://claude.com/resources/articles/make-widgets"
