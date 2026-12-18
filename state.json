@@ -52,7 +52,20 @@
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
     "openai_news": "2026-12-06T14:26:02.664983+00:00"
   },
-  "pending_retries": {},
+  "pending_retries": {
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "attempts": 1,
+      "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
+      "last_attempted_at": "2026-12-18T16:12:36.032682+00:00",
+      "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
+    },
+    "https://www.anthropic.com/research/progress-on-flashprove": {
+      "attempts": 1,
+      "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
+      "last_attempted_at": "2026-12-18T16:12:36.032682+00:00",
+      "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
+    }
+  },
   "schema_version": 1,
   "seen_items": {
     "https://claude.com/resources/articles/agent-observability-on-the-claude-platform": {
