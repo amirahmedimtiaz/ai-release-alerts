@@ -54,15 +54,15 @@
   },
   "pending_retries": {
     "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 19,
+      "attempts": 20,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-18T17:06:30.507451+00:00",
+      "last_attempted_at": "2026-12-18T17:09:30.816159+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 19,
+      "attempts": 20,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-18T17:06:30.507451+00:00",
+      "last_attempted_at": "2026-12-18T17:09:30.816159+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
