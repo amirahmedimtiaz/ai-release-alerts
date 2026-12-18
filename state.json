@@ -46,7 +46,7 @@
       "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
     }
   ],
-  "heartbeat_hour": "2026-12-18T17",
+  "heartbeat_hour": "2026-12-18T18",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -54,27 +54,27 @@
   },
   "pending_retries": {
     "https://openai.com/index/how-we-built-intelligent-ui": {
-      "attempts": 12,
+      "attempts": 13,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-18T17:57:35.423702+00:00",
+      "last_attempted_at": "2026-12-18T18:00:35.687018+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/how-we-built-intelligent-ui: Connection unexpectedly closed"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 36,
+      "attempts": 37,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-18T17:57:35.423702+00:00",
+      "last_attempted_at": "2026-12-18T18:00:35.687018+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
     },
     "https://openai.com/index/market-beyond-your-means": {
-      "attempts": 12,
+      "attempts": 13,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-18T17:57:35.423702+00:00",
+      "last_attempted_at": "2026-12-18T18:00:35.687018+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 36,
+      "attempts": 37,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-18T17:57:35.423702+00:00",
+      "last_attempted_at": "2026-12-18T18:00:35.687018+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
@@ -14119,7 +14119,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-18T17:00:00+00:00",
+      "last_ok_at": "2026-12-18T18:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14127,7 +14127,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-18T17:00:00+00:00",
+      "last_ok_at": "2026-12-18T18:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14135,7 +14135,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-18T17:00:00+00:00",
+      "last_ok_at": "2026-12-18T18:00:00+00:00",
       "provider": "OpenAI"
     }
   }
