@@ -44,6 +44,11 @@
       "message_id": "<2a02f058de250806599218d5@ai-release-alerts.local>",
       "sent_at": "2026-12-18T06:08:26.259858+00:00",
       "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
+    },
+    {
+      "message_id": "<c8d2eaccbab4873387da9b63@ai-release-alerts.local>",
+      "sent_at": "2026-12-18T06:41:28.150789+00:00",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
     }
   ],
   "heartbeat_hour": "2026-12-18T06",
@@ -350,6 +355,14 @@
       "source_id": "claude_articles",
       "status": "sent",
       "title": "How T-Mobile uses Claude to reimagine the customer experience"
+    },
+    "https://claude.com/resources/articles/how-teams-evaluate-new-models": {
+      "first_seen_at": "2026-12-18T06:41:28.150789+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-17T18:38:58+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "How to evaluate new models: four best practices from six teams"
     },
     "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
       "first_seen_at": "2026-12-17T05:30:43.681427+00:00",
