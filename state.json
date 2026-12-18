@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<cf141fdc12f8c7b19cbcf645@ai-release-alerts.local>",
-      "sent_at": "2026-12-16T15:53:31.497368+00:00",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-    },
-    {
       "message_id": "<6975bd1651651b32638cbda4@ai-release-alerts.local>",
       "sent_at": "2026-12-17T04:45:39.448097+00:00",
       "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
