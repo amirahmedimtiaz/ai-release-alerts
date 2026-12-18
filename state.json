@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<a990be618dbd39457d53e27d@ai-release-alerts.local>",
-      "sent_at": "2026-12-16T05:01:30.614017+00:00",
-      "url": "https://claude.com/resources/articles/salesforce-in-claude"
-    },
-    {
       "message_id": "<aea05961fdb42ef7c513a8b8@ai-release-alerts.local>",
       "sent_at": "2026-12-16T06:58:36.961931+00:00",
       "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share"
@@ -36,7 +31,7 @@
       "url": "https://www.anthropic.com/conjectures"
     }
   ],
-  "heartbeat_hour": "2026-12-18T04",
+  "heartbeat_hour": "2026-12-18T05",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -14044,7 +14039,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-18T04:00:00+00:00",
+      "last_ok_at": "2026-12-18T05:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14052,7 +14047,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-18T04:00:00+00:00",
+      "last_ok_at": "2026-12-18T05:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14060,7 +14055,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-18T04:00:00+00:00",
+      "last_ok_at": "2026-12-18T05:00:00+00:00",
       "provider": "OpenAI"
     }
   }
