@@ -54,39 +54,39 @@
   },
   "pending_retries": {
     "https://openai.com/index/faster-inference-with-etched": {
-      "attempts": 62,
+      "attempts": 63,
       "first_seen_at": "2026-12-18T22:21:56.459865+00:00",
-      "last_attempted_at": "2026-12-19T01:25:10.375088+00:00",
+      "last_attempted_at": "2026-12-19T01:28:10.591301+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/faster-inference-with-etched: Connection unexpectedly closed"
     },
     "https://openai.com/index/how-we-built-intelligent-ui": {
-      "attempts": 142,
+      "attempts": 143,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T01:25:10.375088+00:00",
+      "last_attempted_at": "2026-12-19T01:28:10.591301+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/how-we-built-intelligent-ui: Connection unexpectedly closed"
     },
     "https://openai.com/index/human-oversight-of-ai-research": {
-      "attempts": 88,
+      "attempts": 89,
       "first_seen_at": "2026-12-18T21:03:50.513796+00:00",
-      "last_attempted_at": "2026-12-19T01:25:10.375088+00:00",
+      "last_attempted_at": "2026-12-19T01:28:10.591301+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/human-oversight-of-ai-research: Connection unexpectedly closed"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 166,
+      "attempts": 167,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T01:25:10.375088+00:00",
+      "last_attempted_at": "2026-12-19T01:28:10.591301+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
     },
     "https://openai.com/index/market-beyond-your-means": {
-      "attempts": 142,
+      "attempts": 143,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T01:25:10.375088+00:00",
+      "last_attempted_at": "2026-12-19T01:28:10.591301+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 166,
+      "attempts": 167,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T01:25:10.375088+00:00",
+      "last_attempted_at": "2026-12-19T01:28:10.591301+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
