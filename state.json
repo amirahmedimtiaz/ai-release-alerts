@@ -69,6 +69,16 @@
       "message_id": "<59a3bc9939b05d6be576fd5b@ai-release-alerts.local>",
       "sent_at": "2026-12-19T07:36:39.809990+00:00",
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "message_id": "<30bc467cf00aa22895aa281c@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:39:40.053432+00:00",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "message_id": "<d83a856607b58afde171dc27@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:39:40.053432+00:00",
+      "url": "https://openai.com/index/market-beyond-your-means"
     }
   ],
   "heartbeat_hour": "2026-12-19T07",
@@ -77,20 +87,7 @@
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
     "openai_news": "2026-12-06T14:26:02.664983+00:00"
   },
-  "pending_retries": {
-    "https://openai.com/index/faster-inference-with-etched": {
-      "attempts": 185,
-      "first_seen_at": "2026-12-18T22:21:56.459865+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://openai.com/index/faster-inference-with-etched: Connection unexpectedly closed"
-    },
-    "https://openai.com/index/market-beyond-your-means": {
-      "attempts": 265,
-      "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
-    }
-  },
+  "pending_retries": {},
   "schema_version": 1,
   "seen_items": {
     "https://claude.com/resources/articles/agent-observability-on-the-claude-platform": {
@@ -3485,6 +3482,14 @@
       "status": "baseline",
       "title": "How Fanatics and OpenAI streamline the fan experience"
     },
+    "https://openai.com/index/faster-inference-with-etched": {
+      "first_seen_at": "2026-12-19T07:39:40.053432+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "From better models to faster inference with Etched"
+    },
     "https://openai.com/index/faster-physics-in-python": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
       "provider": "OpenAI",
@@ -6092,6 +6097,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "New funding to build towards AGI"
+    },
+    "https://openai.com/index/market-beyond-your-means": {
+      "first_seen_at": "2026-12-19T07:39:40.053432+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Market beyond your means"
     },
     "https://openai.com/index/mattels-iconic-brands": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
