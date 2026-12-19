@@ -46,7 +46,7 @@
       "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
     }
   ],
-  "heartbeat_hour": "2026-12-19T00",
+  "heartbeat_hour": "2026-12-19T01",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -54,39 +54,39 @@
   },
   "pending_retries": {
     "https://openai.com/index/faster-inference-with-etched": {
-      "attempts": 53,
+      "attempts": 54,
       "first_seen_at": "2026-12-18T22:21:56.459865+00:00",
-      "last_attempted_at": "2026-12-19T00:58:08.353063+00:00",
+      "last_attempted_at": "2026-12-19T01:01:08.567364+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/faster-inference-with-etched: Connection unexpectedly closed"
     },
     "https://openai.com/index/how-we-built-intelligent-ui": {
-      "attempts": 133,
+      "attempts": 134,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T00:58:08.353063+00:00",
+      "last_attempted_at": "2026-12-19T01:01:08.567364+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/how-we-built-intelligent-ui: Connection unexpectedly closed"
     },
     "https://openai.com/index/human-oversight-of-ai-research": {
-      "attempts": 79,
+      "attempts": 80,
       "first_seen_at": "2026-12-18T21:03:50.513796+00:00",
-      "last_attempted_at": "2026-12-19T00:58:08.353063+00:00",
+      "last_attempted_at": "2026-12-19T01:01:08.567364+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/human-oversight-of-ai-research: Connection unexpectedly closed"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 157,
+      "attempts": 158,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T00:58:08.353063+00:00",
+      "last_attempted_at": "2026-12-19T01:01:08.567364+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
     },
     "https://openai.com/index/market-beyond-your-means": {
-      "attempts": 133,
+      "attempts": 134,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T00:58:08.353063+00:00",
+      "last_attempted_at": "2026-12-19T01:01:08.567364+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 157,
+      "attempts": 158,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T00:58:08.353063+00:00",
+      "last_attempted_at": "2026-12-19T01:01:08.567364+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
@@ -14131,7 +14131,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-19T00:00:00+00:00",
+      "last_ok_at": "2026-12-19T01:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14139,7 +14139,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-19T00:00:00+00:00",
+      "last_ok_at": "2026-12-19T01:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14147,7 +14147,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-19T00:00:00+00:00",
+      "last_ok_at": "2026-12-19T01:00:00+00:00",
       "provider": "OpenAI"
     }
   }
