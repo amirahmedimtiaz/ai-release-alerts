@@ -39,57 +39,57 @@
   },
   "pending_retries": {
     "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
-      "attempts": 59,
+      "attempts": 60,
       "first_seen_at": "2026-12-19T03:01:24.006072+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://claude.com/resources/articles/morgan-stanley-works-with-claude: Connection unexpectedly closed"
     },
     "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
-      "attempts": 13,
+      "attempts": 14,
       "first_seen_at": "2026-12-19T05:19:39.321900+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture: Connection unexpectedly closed"
     },
     "https://openai.com/index/faster-inference-with-etched": {
-      "attempts": 152,
+      "attempts": 153,
       "first_seen_at": "2026-12-18T22:21:56.459865+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/faster-inference-with-etched: Connection unexpectedly closed"
     },
     "https://openai.com/index/how-we-built-intelligent-ui": {
-      "attempts": 232,
+      "attempts": 233,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/how-we-built-intelligent-ui: Connection unexpectedly closed"
     },
     "https://openai.com/index/human-oversight-of-ai-research": {
-      "attempts": 178,
+      "attempts": 179,
       "first_seen_at": "2026-12-18T21:03:50.513796+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/human-oversight-of-ai-research: Connection unexpectedly closed"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 256,
+      "attempts": 257,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
     },
     "https://openai.com/index/market-beyond-your-means": {
-      "attempts": 232,
+      "attempts": 233,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
-      "attempts": 85,
+      "attempts": 86,
       "first_seen_at": "2026-12-19T01:43:11.691352+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/news/expanding-safeguards-ai-research: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 256,
+      "attempts": 257,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T05:55:43.161656+00:00",
+      "last_attempted_at": "2026-12-19T05:58:43.480581+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
