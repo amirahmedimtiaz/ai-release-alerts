@@ -29,6 +29,46 @@
       "message_id": "<9cf48390637806f7ae5fd382@ai-release-alerts.local>",
       "sent_at": "2026-12-18T07:02:41.433019+00:00",
       "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+    },
+    {
+      "message_id": "<d6aa18c5f02ff355fee80d7c@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "message_id": "<ff99b5a74103e413e0625bfa@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove"
+    },
+    {
+      "message_id": "<a2f9643b686c8984bafa270f@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+    },
+    {
+      "message_id": "<a7c2e8371b3c255d6a294ede@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
+    },
+    {
+      "message_id": "<09d3ebbba61fcb1493b5261a@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
+    },
+    {
+      "message_id": "<88f5bfc0a828ea1a25fbd3da@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "message_id": "<88243b2551bd3a7bd598ae39@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "message_id": "<59a3bc9939b05d6be576fd5b@ai-release-alerts.local>",
+      "sent_at": "2026-12-19T07:36:39.809990+00:00",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     }
   ],
   "heartbeat_hour": "2026-12-19T07",
@@ -38,65 +78,17 @@
     "openai_news": "2026-12-06T14:26:02.664983+00:00"
   },
   "pending_retries": {
-    "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
-      "attempts": 92,
-      "first_seen_at": "2026-12-19T03:01:24.006072+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://claude.com/resources/articles/morgan-stanley-works-with-claude: Connection unexpectedly closed"
-    },
-    "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
-      "attempts": 46,
-      "first_seen_at": "2026-12-19T05:19:39.321900+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture: Connection unexpectedly closed"
-    },
-    "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
-      "attempts": 29,
-      "first_seen_at": "2026-12-19T06:10:44.788098+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://claude.com/resources/articles/seven-security-projects-defenders-start-now: Connection unexpectedly closed"
-    },
     "https://openai.com/index/faster-inference-with-etched": {
       "attempts": 185,
       "first_seen_at": "2026-12-18T22:21:56.459865+00:00",
       "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/faster-inference-with-etched: Connection unexpectedly closed"
     },
-    "https://openai.com/index/how-we-built-intelligent-ui": {
-      "attempts": 265,
-      "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://openai.com/index/how-we-built-intelligent-ui: Connection unexpectedly closed"
-    },
-    "https://openai.com/index/human-oversight-of-ai-research": {
-      "attempts": 211,
-      "first_seen_at": "2026-12-18T21:03:50.513796+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://openai.com/index/human-oversight-of-ai-research: Connection unexpectedly closed"
-    },
-    "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 289,
-      "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
-    },
     "https://openai.com/index/market-beyond-your-means": {
       "attempts": 265,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
       "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
-    },
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
-      "attempts": 118,
-      "first_seen_at": "2026-12-19T01:43:11.691352+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://www.anthropic.com/news/expanding-safeguards-ai-research: Connection unexpectedly closed"
-    },
-    "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 289,
-      "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T07:34:44.662565+00:00",
-      "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
   "schema_version": 1,
@@ -549,6 +541,14 @@
       "status": "baseline",
       "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors"
     },
+    "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-18T15:00:08+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Morgan Stanley works with Claude to investigate financial differences and help fund administration"
+    },
     "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
       "provider": "Anthropic",
@@ -589,6 +589,14 @@
       "status": "sent",
       "title": "Bringing Salesforce into Claude"
     },
+    "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-18T17:17:04+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Salesforce\u2019s Meir Amiel on why safeguards belong in architecture"
+    },
     "https://claude.com/resources/articles/self-hosted-claude-managed-agents": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
       "provider": "Anthropic",
@@ -596,6 +604,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Operate Claude Managed Agents inside your security perimeter"
+    },
+    "https://claude.com/resources/articles/seven-security-projects-defenders-start-now": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-18T18:08:46+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Seven security projects for defenders to start now"
     },
     "https://claude.com/resources/articles/sheets-whiteboards-data": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
@@ -4469,6 +4485,14 @@
       "status": "baseline",
       "title": "How enabling two settings tripled our scores on the ARC-AGI-3 benchmark"
     },
+    "https://openai.com/index/how-we-built-intelligent-ui": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "How we built Intelligent UI in ChatGPT"
+    },
     "https://openai.com/index/how-we-detect-frontier-model-misalignment": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
       "provider": "OpenAI",
@@ -4532,6 +4556,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "OpenAI and Hugging Face partner to address security incident during model evaluation"
+    },
+    "https://openai.com/index/human-oversight-of-ai-research": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
     },
     "https://openai.com/index/hygh": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
@@ -5116,6 +5148,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Introducing GPT-Live"
+    },
+    "https://openai.com/index/introducing-gpt-live-1-2": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video"
     },
     "https://openai.com/index/introducing-gpt-live-1-in-the-api": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
@@ -11157,6 +11197,14 @@
       "status": "baseline",
       "title": "Expanding Project Glasswing"
     },
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Expanding our safeguards on AI research"
+    },
     "https://www.anthropic.com/news/expanding-support-for-scientists": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
       "provider": "Anthropic",
@@ -13644,6 +13692,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Probes Catch Sleeper Agents"
+    },
+    "https://www.anthropic.com/research/progress-on-flashprove": {
+      "first_seen_at": "2026-12-19T07:36:39.809990+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Progress on FlashProve: New features and improved efficiency"
     },
     "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
