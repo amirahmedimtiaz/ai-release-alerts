@@ -39,57 +39,57 @@
   },
   "pending_retries": {
     "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
-      "attempts": 56,
+      "attempts": 57,
       "first_seen_at": "2026-12-19T03:01:24.006072+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://claude.com/resources/articles/morgan-stanley-works-with-claude: Connection unexpectedly closed"
     },
     "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture": {
-      "attempts": 10,
+      "attempts": 11,
       "first_seen_at": "2026-12-19T05:19:39.321900+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture: Connection unexpectedly closed"
     },
     "https://openai.com/index/faster-inference-with-etched": {
-      "attempts": 149,
+      "attempts": 150,
       "first_seen_at": "2026-12-18T22:21:56.459865+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/faster-inference-with-etched: Connection unexpectedly closed"
     },
     "https://openai.com/index/how-we-built-intelligent-ui": {
-      "attempts": 229,
+      "attempts": 230,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/how-we-built-intelligent-ui: Connection unexpectedly closed"
     },
     "https://openai.com/index/human-oversight-of-ai-research": {
-      "attempts": 175,
+      "attempts": 176,
       "first_seen_at": "2026-12-18T21:03:50.513796+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/human-oversight-of-ai-research: Connection unexpectedly closed"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 253,
+      "attempts": 254,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
     },
     "https://openai.com/index/market-beyond-your-means": {
-      "attempts": 229,
+      "attempts": 230,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
-      "attempts": 82,
+      "attempts": 83,
       "first_seen_at": "2026-12-19T01:43:11.691352+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
-      "last_error": "SMTP send failed for https://www.anthropic.com/news/expanding-safeguards-ai-research: Connection unexpectedly closed"
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
+      "last_error": "SMTP send failed for https://www.anthropic.com/news/expanding-safeguards-ai-research: (421, b'4.4.5 Server busy, try again later. (mx.google.com)\\n4.4.5  For more information, go to\\n4.4.5  https://support.google.com/a/answer/3221692  - gsmtp')"
     },
     "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 253,
+      "attempts": 254,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T05:46:42.182149+00:00",
+      "last_attempted_at": "2026-12-19T05:49:42.496990+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
