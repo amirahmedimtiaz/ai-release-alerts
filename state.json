@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<6975bd1651651b32638cbda4@ai-release-alerts.local>",
-      "sent_at": "2026-12-17T04:45:39.448097+00:00",
-      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
-    },
-    {
       "message_id": "<baf5e9e877884a39e958585b@ai-release-alerts.local>",
       "sent_at": "2026-12-17T05:12:41.776736+00:00",
       "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
@@ -54,51 +49,51 @@
   },
   "pending_retries": {
     "https://claude.com/resources/articles/morgan-stanley-works-with-claude": {
-      "attempts": 35,
+      "attempts": 36,
       "first_seen_at": "2026-12-19T03:01:24.006072+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://claude.com/resources/articles/morgan-stanley-works-with-claude: Connection unexpectedly closed"
     },
     "https://openai.com/index/faster-inference-with-etched": {
-      "attempts": 128,
+      "attempts": 129,
       "first_seen_at": "2026-12-18T22:21:56.459865+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/faster-inference-with-etched: Connection unexpectedly closed"
     },
     "https://openai.com/index/how-we-built-intelligent-ui": {
-      "attempts": 208,
+      "attempts": 209,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/how-we-built-intelligent-ui: Connection unexpectedly closed"
     },
     "https://openai.com/index/human-oversight-of-ai-research": {
-      "attempts": 154,
+      "attempts": 155,
       "first_seen_at": "2026-12-18T21:03:50.513796+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/human-oversight-of-ai-research: Connection unexpectedly closed"
     },
     "https://openai.com/index/introducing-gpt-live-1-2": {
-      "attempts": 232,
+      "attempts": 233,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/introducing-gpt-live-1-2: Connection unexpectedly closed"
     },
     "https://openai.com/index/market-beyond-your-means": {
-      "attempts": 208,
+      "attempts": 209,
       "first_seen_at": "2026-12-18T17:24:32.395371+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://openai.com/index/market-beyond-your-means: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
-      "attempts": 61,
+      "attempts": 62,
       "first_seen_at": "2026-12-19T01:43:11.691352+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/news/expanding-safeguards-ai-research: Connection unexpectedly closed"
     },
     "https://www.anthropic.com/research/progress-on-flashprove": {
-      "attempts": 232,
+      "attempts": 233,
       "first_seen_at": "2026-12-18T16:12:36.032682+00:00",
-      "last_attempted_at": "2026-12-19T04:43:35.263007+00:00",
+      "last_attempted_at": "2026-12-19T04:46:35.576380+00:00",
       "last_error": "SMTP send failed for https://www.anthropic.com/research/progress-on-flashprove: Connection unexpectedly closed"
     }
   },
