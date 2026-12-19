@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<699859a80f98f8df18d0871c@ai-release-alerts.local>",
-      "sent_at": "2026-12-17T16:58:32.364342+00:00",
-      "url": "https://www.anthropic.com/conjectures"
-    },
-    {
       "message_id": "<a68c2200641f135866197569@ai-release-alerts.local>",
       "sent_at": "2026-12-18T05:59:25.720688+00:00",
       "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start"
