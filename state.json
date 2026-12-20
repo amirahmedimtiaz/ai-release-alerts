@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<c8d2eaccbab4873387da9b63@ai-release-alerts.local>",
-      "sent_at": "2026-12-18T06:41:28.150789+00:00",
-      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
-    },
-    {
       "message_id": "<9cf48390637806f7ae5fd382@ai-release-alerts.local>",
       "sent_at": "2026-12-18T07:02:41.433019+00:00",
       "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
