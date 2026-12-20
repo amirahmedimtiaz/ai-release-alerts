@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<9cf48390637806f7ae5fd382@ai-release-alerts.local>",
-      "sent_at": "2026-12-18T07:02:41.433019+00:00",
-      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
-    },
-    {
       "message_id": "<d6aa18c5f02ff355fee80d7c@ai-release-alerts.local>",
       "sent_at": "2026-12-19T07:36:39.809990+00:00",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
@@ -56,7 +51,7 @@
       "url": "https://openai.com/index/market-beyond-your-means"
     }
   ],
-  "heartbeat_hour": "2026-12-20T06",
+  "heartbeat_hour": "2026-12-20T07",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -14184,7 +14179,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-20T06:00:00+00:00",
+      "last_ok_at": "2026-12-20T07:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14192,7 +14187,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-20T06:00:00+00:00",
+      "last_ok_at": "2026-12-20T07:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14200,7 +14195,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-20T06:00:00+00:00",
+      "last_ok_at": "2026-12-20T07:00:00+00:00",
       "provider": "OpenAI"
     }
   }
