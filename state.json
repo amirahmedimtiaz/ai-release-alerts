@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<2a02f058de250806599218d5@ai-release-alerts.local>",
-      "sent_at": "2026-12-18T06:08:26.259858+00:00",
-      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude"
-    },
-    {
       "message_id": "<c8d2eaccbab4873387da9b63@ai-release-alerts.local>",
       "sent_at": "2026-12-18T06:41:28.150789+00:00",
       "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models"
