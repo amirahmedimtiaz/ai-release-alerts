@@ -34,6 +34,16 @@
       "message_id": "<7bcfd617ed679f324479c874@ai-release-alerts.local>",
       "sent_at": "2026-12-21T21:00:15.901595+00:00",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "message_id": "<dddb47cfb9befdde06702ce4@ai-release-alerts.local>",
+      "sent_at": "2026-12-21T23:54:29.142899+00:00",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "message_id": "<2c3b122ae57e3cebf8480f8a@ai-release-alerts.local>",
+      "sent_at": "2026-12-21T23:54:29.142899+00:00",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
     }
   ],
   "heartbeat_hour": "2026-12-21T23",
@@ -11757,6 +11767,14 @@
       "status": "sent",
       "title": "Physical AI"
     },
+    "https://www.anthropic.com/news/piloting-a-speed-limit": {
+      "first_seen_at": "2026-12-21T23:54:29.142899+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Piloting a speed limit on AI self-improvement"
+    },
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
       "first_seen_at": "2026-12-15T21:37:07.674093+00:00",
       "provider": "Anthropic",
@@ -12436,6 +12454,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Agents Judgment Calls"
+    },
+    "https://www.anthropic.com/research/ai-changing-ai-research": {
+      "first_seen_at": "2026-12-21T23:54:29.142899+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "How AI is changing AI research"
     },
     "https://www.anthropic.com/research/ai-expectations-gap": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
