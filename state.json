@@ -36,7 +36,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     }
   ],
-  "heartbeat_hour": "2026-12-21T21",
+  "heartbeat_hour": "2026-12-21T22",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -14220,7 +14220,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-21T21:00:00+00:00",
+      "last_ok_at": "2026-12-21T22:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14228,7 +14228,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-21T21:00:00+00:00",
+      "last_ok_at": "2026-12-21T22:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14236,7 +14236,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-21T21:00:00+00:00",
+      "last_ok_at": "2026-12-21T22:00:00+00:00",
       "provider": "OpenAI"
     }
   }
