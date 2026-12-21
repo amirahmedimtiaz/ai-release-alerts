@@ -1,16 +1,5 @@
 {
-  "deliveries": [
-    {
-      "message_id": "<30bc467cf00aa22895aa281c@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:39:40.053432+00:00",
-      "url": "https://openai.com/index/faster-inference-with-etched"
-    },
-    {
-      "message_id": "<d83a856607b58afde171dc27@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:39:40.053432+00:00",
-      "url": "https://openai.com/index/market-beyond-your-means"
-    }
-  ],
+  "deliveries": [],
   "heartbeat_hour": "2026-12-21T07",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
