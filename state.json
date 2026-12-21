@@ -24,6 +24,11 @@
       "message_id": "<324818f1b837d9e5ce3cb6a5@ai-release-alerts.local>",
       "sent_at": "2026-12-21T17:56:56.986822+00:00",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "message_id": "<5685e97eef09b169923c7dd9@ai-release-alerts.local>",
+      "sent_at": "2026-12-21T19:36:02.700112+00:00",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     }
   ],
   "heartbeat_hour": "2026-12-21T19",
@@ -9762,6 +9767,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Claude Opus 5 5"
+    },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "first_seen_at": "2026-12-21T19:36:02.700112+00:00",
+      "provider": "Anthropic",
+      "published_at": null,
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
     },
     "https://www.anthropic.com/claude-sonnet-5-5": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
