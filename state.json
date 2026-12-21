@@ -19,6 +19,11 @@
       "message_id": "<c9e015605be1a0a905e3430b@ai-release-alerts.local>",
       "sent_at": "2026-12-21T17:53:56.803391+00:00",
       "url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+      "message_id": "<324818f1b837d9e5ce3cb6a5@ai-release-alerts.local>",
+      "sent_at": "2026-12-21T17:56:56.986822+00:00",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
     }
   ],
   "heartbeat_hour": "2026-12-21T17",
@@ -12149,6 +12154,14 @@
       "source_id": "anthropic_site",
       "status": "baseline",
       "title": "Updates To Our Consumer Terms"
+    },
+    "https://www.anthropic.com/news/updating-claudes-constitution": {
+      "first_seen_at": "2026-12-21T17:56:56.986822+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "source_id": "anthropic_site",
+      "status": "sent",
+      "title": "Updating Claude\u2019s constitution"
     },
     "https://www.anthropic.com/news/updating-our-usage-policy": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
