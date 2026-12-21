@@ -1,46 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<d6aa18c5f02ff355fee80d7c@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-    },
-    {
-      "message_id": "<ff99b5a74103e413e0625bfa@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://www.anthropic.com/research/progress-on-flashprove"
-    },
-    {
-      "message_id": "<a2f9643b686c8984bafa270f@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
-    },
-    {
-      "message_id": "<a7c2e8371b3c255d6a294ede@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture"
-    },
-    {
-      "message_id": "<09d3ebbba61fcb1493b5261a@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude"
-    },
-    {
-      "message_id": "<88f5bfc0a828ea1a25fbd3da@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://openai.com/index/human-oversight-of-ai-research"
-    },
-    {
-      "message_id": "<88243b2551bd3a7bd598ae39@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
-    },
-    {
-      "message_id": "<59a3bc9939b05d6be576fd5b@ai-release-alerts.local>",
-      "sent_at": "2026-12-19T07:36:39.809990+00:00",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
       "message_id": "<30bc467cf00aa22895aa281c@ai-release-alerts.local>",
       "sent_at": "2026-12-19T07:39:40.053432+00:00",
       "url": "https://openai.com/index/faster-inference-with-etched"
