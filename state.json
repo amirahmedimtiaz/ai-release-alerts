@@ -66,7 +66,7 @@
       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
     }
   ],
-  "heartbeat_hour": "2026-12-22T18",
+  "heartbeat_hour": "2026-12-22T19",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -14298,7 +14298,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-22T18:00:00+00:00",
+      "last_ok_at": "2026-12-22T19:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14306,7 +14306,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-22T18:00:00+00:00",
+      "last_ok_at": "2026-12-22T19:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14314,7 +14314,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-22T18:00:00+00:00",
+      "last_ok_at": "2026-12-22T19:00:00+00:00",
       "provider": "OpenAI"
     }
   }
