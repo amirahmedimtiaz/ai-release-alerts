@@ -49,6 +49,11 @@
       "message_id": "<cdbe1e428de9183a46f51504@ai-release-alerts.local>",
       "sent_at": "2026-12-22T07:37:05.837391+00:00",
       "url": "https://claude.com/resources/articles/claude-3d-builds"
+    },
+    {
+      "message_id": "<f0d10c2831494cc6f6aca051@ai-release-alerts.local>",
+      "sent_at": "2026-12-22T14:49:34.832677+00:00",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
     }
   ],
   "heartbeat_hour": "2026-12-22T14",
@@ -7443,6 +7448,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)"
+    },
+    "https://openai.com/index/opening-an-openai-office-in-canada": {
+      "first_seen_at": "2026-12-22T14:49:34.832677+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Opening an OpenAI Office in Canada"
     },
     "https://openai.com/index/operator-system-card": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
