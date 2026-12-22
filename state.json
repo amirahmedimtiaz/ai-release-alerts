@@ -44,6 +44,11 @@
       "message_id": "<2c3b122ae57e3cebf8480f8a@ai-release-alerts.local>",
       "sent_at": "2026-12-21T23:54:29.142899+00:00",
       "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "message_id": "<cdbe1e428de9183a46f51504@ai-release-alerts.local>",
+      "sent_at": "2026-12-22T07:37:05.837391+00:00",
+      "url": "https://claude.com/resources/articles/claude-3d-builds"
     }
   ],
   "heartbeat_hour": "2026-12-22T07",
@@ -94,6 +99,14 @@
       "source_id": "claude_articles",
       "status": "baseline",
       "title": "Building always-on agents"
+    },
+    "https://claude.com/resources/articles/claude-3d-builds": {
+      "first_seen_at": "2026-12-22T07:37:05.837391+00:00",
+      "provider": "Anthropic",
+      "published_at": "2026-12-21T19:34:45+00:00",
+      "source_id": "claude_articles",
+      "status": "sent",
+      "title": "Turn ideas into physical objects with Claude 3D Builds"
     },
     "https://claude.com/resources/articles/claude-duet": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
