@@ -64,6 +64,11 @@
       "message_id": "<e3e6b7a6d6598b9ecb1454da@ai-release-alerts.local>",
       "sent_at": "2026-12-22T18:05:08.029885+00:00",
       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "message_id": "<485b3725f878d0a2ea3e616c@ai-release-alerts.local>",
+      "sent_at": "2026-12-22T19:14:12.171136+00:00",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
     }
   ],
   "heartbeat_hour": "2026-12-22T19",
@@ -1706,6 +1711,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "ChatGPT\u2019s expanding world of work"
+    },
+    "https://openai.com/index/chatgpt-financial-services-updates": {
+      "first_seen_at": "2026-12-22T19:14:12.171136+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     "https://openai.com/index/chatgpt-for-academic-researchers": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
