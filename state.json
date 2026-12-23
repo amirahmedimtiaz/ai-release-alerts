@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<7bcfd617ed679f324479c874@ai-release-alerts.local>",
-      "sent_at": "2026-12-21T21:00:15.901595+00:00",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
-    },
-    {
       "message_id": "<dddb47cfb9befdde06702ce4@ai-release-alerts.local>",
       "sent_at": "2026-12-21T23:54:29.142899+00:00",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
@@ -56,7 +51,7 @@
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
     }
   ],
-  "heartbeat_hour": "2026-12-23T20",
+  "heartbeat_hour": "2026-12-23T21",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
     "claude_articles": "2026-12-06T14:26:02.664983+00:00",
@@ -14320,7 +14315,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-23T20:00:00+00:00",
+      "last_ok_at": "2026-12-23T21:00:00+00:00",
       "provider": "Anthropic"
     },
     "claude_articles": {
@@ -14328,7 +14323,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-23T20:00:00+00:00",
+      "last_ok_at": "2026-12-23T21:00:00+00:00",
       "provider": "Anthropic"
     },
     "openai_news": {
@@ -14336,7 +14331,7 @@
       "consecutive_failures": 0,
       "last_alerted_at": null,
       "last_error": "",
-      "last_ok_at": "2026-12-23T20:00:00+00:00",
+      "last_ok_at": "2026-12-23T21:00:00+00:00",
       "provider": "OpenAI"
     }
   }
