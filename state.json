@@ -59,6 +59,11 @@
       "message_id": "<bcb138e2775990be69911346@ai-release-alerts.local>",
       "sent_at": "2026-12-22T19:35:13.486322+00:00",
       "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "message_id": "<7c825765ca7384c2b9af201f@ai-release-alerts.local>",
+      "sent_at": "2026-12-23T17:07:06.582913+00:00",
+      "url": "https://openai.com/index/animating-worlds"
     }
   ],
   "heartbeat_hour": "2026-12-23T17",
@@ -1061,6 +1066,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "An Alien Mind"
+    },
+    "https://openai.com/index/animating-worlds": {
+      "first_seen_at": "2026-12-23T17:07:06.582913+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "Animating worlds"
     },
     "https://openai.com/index/announcing-devday-2025": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
