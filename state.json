@@ -1,21 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<9935b53850acd7226995d226@ai-release-alerts.local>",
-      "sent_at": "2026-12-21T14:05:31.531594+00:00",
-      "url": "https://openai.com/index/voyager"
-    },
-    {
-      "message_id": "<446ffdd3202a17c57ae8693b@ai-release-alerts.local>",
-      "sent_at": "2026-12-21T14:05:31.531594+00:00",
-      "url": "https://openai.com/index/gpt-ada-physics"
-    },
-    {
-      "message_id": "<7686e777aa8296aa1571d7e9@ai-release-alerts.local>",
-      "sent_at": "2026-12-21T14:05:31.531594+00:00",
-      "url": "https://openai.com/index/next-generation-game-development"
-    },
-    {
       "message_id": "<c9e015605be1a0a905e3430b@ai-release-alerts.local>",
       "sent_at": "2026-12-21T17:53:56.803391+00:00",
       "url": "https://www.anthropic.com/research/aligning-claude"
