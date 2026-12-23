@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<5685e97eef09b169923c7dd9@ai-release-alerts.local>",
-      "sent_at": "2026-12-21T19:36:02.700112+00:00",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-    },
-    {
       "message_id": "<7bcfd617ed679f324479c874@ai-release-alerts.local>",
       "sent_at": "2026-12-21T21:00:15.901595+00:00",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
