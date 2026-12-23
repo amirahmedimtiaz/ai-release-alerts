@@ -1,16 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<dddb47cfb9befdde06702ce4@ai-release-alerts.local>",
-      "sent_at": "2026-12-21T23:54:29.142899+00:00",
-      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
-    },
-    {
-      "message_id": "<2c3b122ae57e3cebf8480f8a@ai-release-alerts.local>",
-      "sent_at": "2026-12-21T23:54:29.142899+00:00",
-      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
-    },
-    {
       "message_id": "<cdbe1e428de9183a46f51504@ai-release-alerts.local>",
       "sent_at": "2026-12-22T07:37:05.837391+00:00",
       "url": "https://claude.com/resources/articles/claude-3d-builds"
