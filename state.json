@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<cdbe1e428de9183a46f51504@ai-release-alerts.local>",
-      "sent_at": "2026-12-22T07:37:05.837391+00:00",
-      "url": "https://claude.com/resources/articles/claude-3d-builds"
-    },
-    {
       "message_id": "<f0d10c2831494cc6f6aca051@ai-release-alerts.local>",
       "sent_at": "2026-12-22T14:49:34.832677+00:00",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada"
