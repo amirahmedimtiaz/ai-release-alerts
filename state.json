@@ -39,6 +39,11 @@
       "message_id": "<3469fb61857b62c2b523d019@ai-release-alerts.local>",
       "sent_at": "2026-12-23T20:43:29.127204+00:00",
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    },
+    {
+      "message_id": "<4fab33da78714cc20d4d123f@ai-release-alerts.local>",
+      "sent_at": "2026-12-24T02:04:46.422493+00:00",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     }
   ],
   "heartbeat_hour": "2026-12-24T02",
@@ -8905,6 +8910,14 @@
       "source_id": "openai_news",
       "status": "baseline",
       "title": "Supporting nonprofit and community innovation"
+    },
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "first_seen_at": "2026-12-24T02:04:46.422493+00:00",
+      "provider": "OpenAI",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "source_id": "openai_news",
+      "status": "sent",
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1"
     },
     "https://openai.com/index/swe-lancer": {
       "first_seen_at": "2026-12-06T14:26:02.664983+00:00",
