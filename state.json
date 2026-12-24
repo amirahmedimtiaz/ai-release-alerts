@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<6502fab165bc9cf8bf62d2e6@ai-release-alerts.local>",
-      "sent_at": "2026-12-22T17:05:04.675619+00:00",
-      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter"
-    },
-    {
       "message_id": "<e3e6b7a6d6598b9ecb1454da@ai-release-alerts.local>",
       "sent_at": "2026-12-22T18:05:08.029885+00:00",
       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
