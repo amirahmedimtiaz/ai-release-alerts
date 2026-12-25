@@ -1,11 +1,6 @@
 {
   "deliveries": [
     {
-      "message_id": "<7c825765ca7384c2b9af201f@ai-release-alerts.local>",
-      "sent_at": "2026-12-23T17:07:06.582913+00:00",
-      "url": "https://openai.com/index/animating-worlds"
-    },
-    {
       "message_id": "<3469fb61857b62c2b523d019@ai-release-alerts.local>",
       "sent_at": "2026-12-23T20:43:29.127204+00:00",
       "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
