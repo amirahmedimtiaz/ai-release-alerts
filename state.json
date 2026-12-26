@@ -1,11 +1,5 @@
 {
-  "deliveries": [
-    {
-      "message_id": "<4fab33da78714cc20d4d123f@ai-release-alerts.local>",
-      "sent_at": "2026-12-24T02:04:46.422493+00:00",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
-    }
-  ],
+  "deliveries": [],
   "heartbeat_hour": "2026-12-26T02",
   "initialized_sources": {
     "anthropic_site": "2026-12-06T14:26:02.664983+00:00",
