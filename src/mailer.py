@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from email.message import EmailMessage
 import hashlib
+import os
 from html import escape
 import re
 import smtplib
@@ -123,7 +124,9 @@ def render_text_alert(item: ReleaseItem, summary: SummaryResult, *, detected_at:
         label,
         summary.text.strip(),
     ]
-    if not summary.used_ai and summary.fallback_reason:
+    if not summary.used_ai and os.getenv("DEFER_TO_CODEX") == "1":
+        lines.extend(["", "Codex summary pending. It will follow in this thread."])
+    elif not summary.used_ai and summary.fallback_reason:
         lines.extend(["", f"Note: AI summary unavailable ({summary.fallback_reason})."])
     lines.extend(["", f"Read official post: {item.canonical_url}"])
     return "\n".join(lines)
@@ -148,7 +151,9 @@ def render_html_alert(item: ReleaseItem, summary: SummaryResult, *, detected_at:
         )
 
     fallback_note = ""
-    if not summary.used_ai and summary.fallback_reason:
+    if not summary.used_ai and os.getenv("DEFER_TO_CODEX") == "1":
+        fallback_note = "<p>Codex summary pending. It will follow in this thread.</p>"
+    elif not summary.used_ai and summary.fallback_reason:
         fallback_note = (
             f'<p style="margin:12px 0 0;color:#667085;font-size:12px;line-height:1.5">'
             f'AI summary was temporarily skipped ({escape(summary.fallback_reason)}); showing official excerpt so this alert was not delayed.'

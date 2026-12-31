@@ -135,3 +135,13 @@ def test_health_and_recovery_email_rendering() -> None:
     assert "Recovered" in r_subj
     assert "recovered" in r_text.lower()
     assert "Source Recovered" in r_html
+
+
+def test_deferred_alert(monkeypatch):
+    monkeypatch.setenv("DEFER_TO_CODEX", "1")
+    summary = OpenAISummarizer(api_key="").summarize(_sample_item(), ArticleContent())
+    assert not summary.used_ai
+    for render in (render_html_alert, render_text_alert):
+        content = render(_sample_item(), summary)
+        assert "Codex summary pending." in content
+        assert "API_KEY" not in content

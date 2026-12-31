@@ -56,7 +56,9 @@ jobs:
           EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
           EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
           EMAIL_RECEIVER: ${{ secrets.EMAIL_RECEIVER }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Send the immediate excerpt. The user's Codex client handles summaries.
+          OPENAI_API_KEY: ""
+          DEFER_TO_CODEX: "1"
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5-nano' }}
           OPENAI_REASONING_EFFORT: ${{ vars.OPENAI_REASONING_EFFORT || 'low' }}
       - name: Start successor worker
